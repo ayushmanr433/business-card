@@ -1,0 +1,25 @@
+body{
+    margin: 20px;
+    text-align: center;
+    text-decoration: dotted;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  
+}
+.avatar{
+    width: 150px;
+ 
+}
+
+.card{
+    padding: 20px;
+    display: flex;
+    width: 400px;
+    margin: 0 auto ;
+    background: aliceblue;
+    color: #2b2839;
+    border: 6px solid #790707;
+    justify-content: space-around;
+}
+.border-blue{
+     border: 1px dotted blue;
+}
